@@ -1,7 +1,7 @@
 # Alan Кай — Сайт спа-салона
 
 ## 🚀 Демо
-[Посмотреть на GitHub Pages](https://ваш-логин.github.io/имя-репозитория/)
+[Посмотреть на GitHub Pages](https://atoyanartem.github.io/alan/)
 
 ## 📁 Структура проекта
 - `index.html` — главная страница
